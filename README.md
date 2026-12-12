@@ -31,4 +31,4 @@ I'm looking for a **co-op training opportunity** in data science and analytics.
 
 ## Connect
 
-- LinkedIn
+- LinkedIn(www.linkedin.com/in/fay-al-zahrany)
