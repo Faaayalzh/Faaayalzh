@@ -1,77 +1,34 @@
 # Hi, I'm Fay 👋
 
-Data Science student at Umm Al-Qura University with a strong interest in data analytics, machine learning, and computer vision.
+Data Science student at Umm Al-Qura University, Makkah.
 
-Currently seeking a Co-op Training opportunity where I can apply my technical skills, contribute to real-world projects, and continue developing as a data professional.
+I'm looking for a **co-op training opportunity** in data science and analytics.
 
-## Skills
+## What I work with
 
-### Data Analytics & Machine Learning
-- Python (Pandas, NumPy, Scikit-learn)
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Machine Learning Models
+- **Data visualization:** Tableau
+- **Data cleaning and analysis:** Python (pandas, scikit-learn)
+- **Computer Vision & ML:** OpenCV, Machine Learning algorithms
+- **Databases:** SQL, MySQL
+- **Web Development:** HTML5, CSS3, JavaScript
+- **Knowledge representation:** OWL, Protégé, SPARQL
 
-### Data Visualization
-- Tableau
-- Dashboard Design
-- Data Storytelling
+## Projects
 
-### Computer Vision
-- OpenCV
-- Image Processing
-- Image Classification
+- **Garbage Image Classification:** compared a Custom CNN, Fine-Tuned MobileNetV2, and HOG + Linear SVM for multi-class garbage image classification, including preprocessing, model training, and performance evaluation.
 
-### Databases
-- SQL
-- MySQL
-- Database Design
+- **SODA Date Variety Classification:** an end-to-end machine learning pipeline for classifying Saudi date varieties using computer vision and OpenCV.
 
-### Knowledge Representation
-- OWL
-- Protégé
-- SPARQL
+- **College of Computing Ontology:** an OWL ontology modeling the College of Computing at UQU using Protégé and SPARQL.
 
-### Web Development
-- HTML5
-- CSS3
-- JavaScript
+- **Student Habits Performance Dashboard:** an interactive Tableau dashboard on how study habits, sleep, and motivation relate to exam performance.
 
----
+- **Fitness Tracker Preprocessing:** cleaning, EDA, and preprocessing of a large fitness-tracker dataset in Python.
 
-## Featured Projects
+- **Amusement Park Database:** a relational database design and implementation in MySQL.
 
-### Saudi Date Variety Classification (SODA)
-Developed an end-to-end machine learning pipeline for classifying Saudi date varieties using computer vision techniques and OpenCV.
+- **Bakery House Website:** a responsive web application built with HTML5, CSS3, and JavaScript featuring interactive order and contact forms.
 
-### Garbage Image Classification
-Compared a Custom CNN, Fine-Tuned MobileNetV2, and HOG + Linear SVM for multi-class waste image classification using deep learning and computer vision techniques.
+## Connect
 
-### College of Computing Ontology
-Designed and implemented an OWL ontology for the College of Computing at Umm Al-Qura University using Protégé and SPARQL.
-
-### Student Habits Performance Dashboard
-Built an interactive Tableau dashboard analyzing the relationship between study habits, sleep patterns, motivation levels, and academic performance.
-
-### Fitness Tracker Data Analysis
-Performed data cleaning, exploratory analysis, and preprocessing on a large fitness-tracker dataset using Python.
-
-### Amusement Park Database
-Designed and implemented a relational database system in MySQL following database normalization principles.
-
-### Bakery House Website
-Developed a responsive website using HTML, CSS, and JavaScript featuring interactive order and contact forms.
-
----
-
-## Education
-
-**Umm Al-Qura University**
-Bachelor of Data Science
-
----
-
-## Connect With Me
-
-- LinkedIn: [Add Your LinkedIn URL]
-- Email: [Add Your Email]
+- LinkedIn
