@@ -29,6 +29,6 @@ I'm looking for a **co-op training opportunity** in data science and analytics.
 
 - **Bakery House Website:** a responsive web application built with HTML5, CSS3, and JavaScript featuring interactive order and contact forms.
 
-## Connect
+  ## Connect
 
-- LinkedIn(www.linkedin.com/in/fay-al-zahrany)
+- [LinkedIn](www.linkedin.com/in/fay-al-zahrany)
