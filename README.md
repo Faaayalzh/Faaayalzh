@@ -1,2 +1,35 @@
-<img width="4032" height="918" alt="image" src="https://github.com/user-attachments/assets/8efeaf6f-8e6b-4634-8334-47f111729630" /><img width="4032" height="918" alt="image" src="https://github.com/user-attachments/assets/850fd983-2c11-4760-abb9-2c24e348b559" />
-<img width="268" height="2268" alt="image" src="https://github.com/user-attachments/assets/77076407-6594-474c-b35e-55d37e1bd515" />
+# Hi, I'm Fay 👋
+
+Data Science student at Umm Al-Qura University.
+
+This GitHub profile is a collection of my academic and personal projects in:
+
+- Data Science
+- Machine Learning
+- Computer Vision
+- Data Analytics
+- Databases
+- Knowledge Representation
+
+## Featured Projects
+
+### Garbage Image Classification
+Multi-class waste image classification using Custom CNN, MobileNetV2, and HOG + SVM.
+
+### Saudi Date Variety Classification (SODA)
+Computer vision project for Saudi date classification using OpenCV.
+
+### College of Computing Ontology
+OWL ontology developed using Protégé and SPARQL.
+
+### Student Habits Performance Dashboard
+Interactive Tableau dashboard for educational data analysis.
+
+### Fitness Tracker Data Analysis
+Data cleaning, preprocessing, and exploratory analysis using Python.
+
+### Amusement Park Database
+Relational database design and implementation using MySQL.
+
+### Bakery House Website
+Responsive website built with HTML, CSS, and JavaScript.
